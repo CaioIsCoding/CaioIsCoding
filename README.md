@@ -13,6 +13,7 @@ Right now I run [.jasc](https://justanothersoftware.co), a small Data & AI lab, 
 ## What I'm up to
 
 - 🔭 Shipping AI and data systems with teams at .jasc
+- ☁️ Fixed-scope cloud and data-platform work at .jasc, when the deliverable is written down
 - 🧪 Wiring evals and observability into LLM apps from day one, not as an afterthought
 - 🛠️ Wrangling Spark jobs on Databricks and Snowflake, usually on AWS
 - 🖨️ Off the clock: 3D printing, Klipper, and way too many side projects
